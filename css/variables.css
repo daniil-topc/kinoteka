@@ -1,0 +1,40 @@
+:root {
+	/* Фоны */
+	--bg: #0b0b0f;
+	--surface: #15151c;
+	--surface-2: #1f1f29;
+	--border: #2a2a36;
+
+	/* Текст */
+	--text: #f4f4f6;
+	--text-muted: #9b9baa;
+
+	/* Акцент */
+	--accent: #ff5a3c;
+	--accent-hover: #ff7a60;
+
+	/* Рейтинг */
+	--rating-high: #3dd68c;
+	--rating-mid: #ffc24b;
+	--rating-low: #ff6b6b;
+
+	/* Шрифты */
+	--font-heading: 'Unbounded', sans-serif;
+	--font-body: 'Manrope', sans-serif;
+
+	/* Скругления */
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 20px;
+	--radius-full: 999px;
+
+	/* Размеры и отступы */
+	--container-width: 1280px;
+	--page-padding: 80px;
+	--grid-gap: 24px;
+	--header-height: 72px;
+	--section-gap: 72px;
+
+	/* Анимации */
+	--transition: 0.2s ease;
+}
