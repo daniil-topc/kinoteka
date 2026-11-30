@@ -1,3 +1,13 @@
+.header {
+	border-bottom: 1px solid var(--border);
+}
+
+.container {
+	max-width: calc(var(--container-width) + var(--page-padding) * 2);
+	padding-inline: var(--page-padding);
+	margin: 0 auto;
+}
+
 .header-inner {
 	display: flex;
 	align-items: center;
